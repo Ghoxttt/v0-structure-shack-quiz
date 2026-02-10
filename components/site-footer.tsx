@@ -9,7 +9,7 @@ export function SiteFooter() {
           <span className="text-sm font-medium">Anatomy Quiz Hub</span>
         </div>
         <p className="text-sm text-muted-foreground">
-          Built for students, by students. Study smarter, not harder.
+          Copyright 2026 @Tony
         </p>
       </div>
     </footer>
